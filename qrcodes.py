@@ -27,3 +27,4 @@ generate_qr(website_url, "my_qr_code.png")
 
 
 # To run this code, ensure you have the 'qrcode' library installed.
+print ("hello word")
