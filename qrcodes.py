@@ -1,5 +1,7 @@
 import os, qrcode
 
+print("hahahhahahahahahhhahahhaha insert evil laugh here!!!!")
+
 def generate_qr(data, filename):
     # Create a QR Code instance
     qr = qrcode.QRCode(
