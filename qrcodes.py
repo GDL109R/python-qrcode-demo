@@ -24,3 +24,6 @@ def generate_qr(data, filename):
 # --- Usage ---
 website_url = input('Enter the website URL to encode in QR code: ')
 generate_qr(website_url, "my_qr_code.png")
+
+
+# To run this code, ensure you have the 'qrcode' library installed.
