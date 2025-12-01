@@ -27,3 +27,5 @@ generate_qr(website_url, "my_qr_code.png")
 
 
 # To run this code, ensure you have the 'qrcode' library installed.
+
+# This change will show up in the "Test" branch.
